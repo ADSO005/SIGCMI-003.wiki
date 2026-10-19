@@ -46,7 +46,7 @@
 
 ## 📦 7. Deliverables
 📌 Final project deliverables  
-- 📁 [Deliverables](https://github.com/ADSO005/SIGCMI/wiki/7.-Deliverables#-7-deliverables)
+- 📁 [Deliverables](https://github.com/ADSO005/SIGCMI-003/wiki/7.-Deliverables#-7-deliverables)
 
 ---
 
