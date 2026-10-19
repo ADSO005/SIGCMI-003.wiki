@@ -66,7 +66,7 @@ The project is developed using the **Scrum** methodology, organizing the work in
 
 ## 👥 Members and Roles
 
-|Name |Email |Number Phone |Roles |User|
+|Name |Email |Roles |User|
 |---------------------|----------------------------|-------------|-----------|-----------|
 |Santiago Galindo |hernnadezsantiago.00@gmail.com | Back-end |<a href="https://github.com/SANTIAGO-HERNANDEZ-1089" style="text-decoration: none;">@SANTIAGO-HERNANDEZ-1089</a>|
 |Cristians Marmolejo |CFMR25886781@soy.sena.edu.co | Back-end |<a href="https://github.com/CristiansMarmolejo2412" style="text-decoration: none;">@CristiansMarmolejo2412</a>|
