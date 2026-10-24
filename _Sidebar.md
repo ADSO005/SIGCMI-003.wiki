@@ -17,7 +17,7 @@ To develop a robust and scalable web-based system that allows for the efficient 
 
 ---
 
-##📍 Scope
+## 📍 Scope
 
 The system will allow:
 
@@ -36,6 +36,7 @@ The system will allow:
 - Implementation using a 3-tier architecture (Frontend, Backend, Database).
 
 - Complete system documentation using UML diagrams and Entity-Relationship models.
+
 ---
 
 ## 💻 Technologies Used
