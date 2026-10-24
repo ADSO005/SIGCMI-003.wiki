@@ -78,7 +78,7 @@ The project is developed using the **Scrum** methodology, organizing the work in
 
 ## 🔗 Important Links
 
-- 📂 <a href="https://github.com/ADSO005/SIGCMI">Repository</a>
+- 📂 <a href="https://github.com/ADSO005/SIGCMI-003/wiki">Repository</a>
 
 - 🎨 [Figma Design](https://www.figma.com/design/qktdx9tseDBbUYzJdUoJVX/Untitled?node-id=0-1&p=f&t=YdFtI7v8Xel6MkcV-0)
 
