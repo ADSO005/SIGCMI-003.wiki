@@ -82,7 +82,7 @@ The project is developed using the **Scrum** methodology, organizing the work in
 
 - 🎨 [Figma Design](https://www.figma.com/design/qktdx9tseDBbUYzJdUoJVX/Untitled?node-id=0-1&p=f&t=YdFtI7v8Xel6MkcV-0)
 
-- 📊 <a href="https://github.com/orgs/ADSO005/projects/4">Project Board</a> 
+- 📊 <a href="https://github.com/orgs/ADSO005/projects/8">Project Board</a> 
 
 ---
 
