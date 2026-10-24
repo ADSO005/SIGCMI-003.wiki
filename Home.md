@@ -11,13 +11,13 @@ The system facilitates user registration, authentication, appointment scheduling
 
 ---
 
-##🎯 General Objective
+## 🎯 General Objective
 
 To develop a robust and scalable web-based system that allows for the efficient management of medical appointments, optimizing interaction between patients, physicians, and administrators through an organized architecture and best practices in software development.
 
 ---
 
-##📍 Scope
+## 📍 Scope
 
 The system will allow:
 
@@ -36,15 +36,16 @@ The system will allow:
 - Implementation using a 3-tier architecture (Frontend, Backend, Database).
 
 - Complete system documentation using UML diagrams and Entity-Relationship models.
+
 ---
 
 ## 💻 Technologies Used
 
 **Frontend:** 
-- (React )
+- Pug, Tailwind CSS
 
 **Backend:** 
-- REST API (Node.js )
+- Node.js, Express.js 
 
 **Database:** 
 - MySQL
@@ -70,6 +71,7 @@ The project is developed using the **Scrum** methodology, organizing the work in
 |---------------------|----------------------------|-----------|-----------|
 |Santiago Galindo |hernnadezsantiago.00@gmail.com | Back-end |<a href="https://github.com/SANTIAGO-HERNANDEZ-1089" style="text-decoration: none;">@SANTIAGO-HERNANDEZ-1089</a>|
 |Cristians Marmolejo |CFMR25886781@soy.sena.edu.co | Back-end |<a href="https://github.com/CristiansMarmolejo2412" style="text-decoration: none;">@CristiansMarmolejo2412</a>|
+|Joseph Gomez | gomezjoseph.ca@gmail.com | Back-end | <a href="" style="text-decoration: none;">@JosephGomez8</a> |
 |Karen Yulieth Herrera|herrerayulieth254@gmail.com | Analyst/Fronted |<a href="https://github.com/herrerayulieth254-star" style="text-decoration: none;">@herrerayulieth254-star</a>|
 |Karen Daniela Tamayo |kdaniela0731@gmail.com | Full-stack |<a href="https://github.com/kdaniela0731-droid" style="text-decoration: none;">@kdaniela0731-droid</a>|
 
