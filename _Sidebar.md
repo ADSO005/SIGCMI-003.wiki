@@ -15,8 +15,8 @@
 - 🧩 [Components](https://github.com/ADSO005/SIGCMI-003/wiki/2.-UML-Diagrams-and-Modeling#-component-diagram)
 - 🖥 [Deployment](https://github.com/ADSO005/SIGCMI/wiki/2.-UML-Diagrams-and-Modeling#-4-deployment-diagram)
 - 📊 [Classes](https://github.com/ADSO005/SIGCMI-003/wiki/2.-UML-Diagrams-and-Modeling#-class-diagram)
-- 🗄️ [Entity-Relationship](https://github.com/ADSO005/SIGCMI/wiki/2.-UML-Diagrams-and-Modeling#-6-entity-relationship-model-erm)
-- 🔄 [Secuencia](https://github.com/ADSO005/SIGCMI/wiki/2.-UML-Diagrams-and-Modeling#-7-sequence-diagrams)
+- 🗄️ [Entity-Relationship](https://github.com/ADSO005/SIGCMI-003/wiki/2.-UML-Diagrams-and-Modeling#-entity-relationship-model-erm)
+- 🔄 [Secuencia]()
 
 ---
 
