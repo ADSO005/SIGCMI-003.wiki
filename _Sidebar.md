@@ -4,7 +4,7 @@
 
 ## 🧾 1. Requirements
 📌 System requirements specification  
-- [Requirements](1.%20Requirements)
+- [Requirements](https://github.com/ADSO005/SIGCMI-003/wiki/1.-Requirements)
 
 ---
 
