@@ -1,93 +1,61 @@
-# 🏥 SIGCMI
-## Integrated Medical Appointment Management System
+# 🚀 SIGCMI Wiki - Intelligent Medical Appointment Management System
+# 🏡[Home](home)
+---
+
+## 🧾 1. Requirements
+📌 System requirements specification  
+- [Requirements](1.%20Requirements)
 
 ---
 
-## 📌 System Description
-
-SIGCMI is a web-based system designed to efficiently manage medical appointments, enabling interaction between patients, physicians, and administrators.
-
-The system facilitates user registration, authentication, appointment scheduling, management of medical specialties, and general system administration.
-
----
-
-## 🎯 General Objective
-
-To develop a robust and scalable web-based system that allows for the efficient management of medical appointments, optimizing interaction between patients, physicians, and administrators through an organized architecture and best practices in software development.
+## 📊 2. UML Diagrams & Modeling
+📌 System modeling and technical design  
+- 🔎 [Context](https://github.com/ADSO005/SIGCMI/wiki/2.-UML-Diagrams-and-Modeling#-1context-diagram)
+- 🏗️ [Architecture](https://github.com/ADSO005/SIGCMI/wiki/2.-UML-Diagrams-and-Modeling#-2-architecture-diagram)
+- 🧩 [Components](https://github.com/ADSO005/SIGCMI/wiki/2.-UML-Diagrams-and-Modeling#-3-component-diagram)
+- 🖥 [Deployment](https://github.com/ADSO005/SIGCMI/wiki/2.-UML-Diagrams-and-Modeling#-4-deployment-diagram)
+- 📊 [Classes](https://github.com/ADSO005/SIGCMI/wiki/2.-UML-Diagrams-and-Modeling#-5-class-diagram)
+- 🗄️ [Entity-Relationship](https://github.com/ADSO005/SIGCMI/wiki/2.-UML-Diagrams-and-Modeling#-6-entity-relationship-model-erm)
+- 🔄 [Secuencia](https://github.com/ADSO005/SIGCMI/wiki/2.-UML-Diagrams-and-Modeling#-7-sequence-diagrams)
 
 ---
 
-## 📍 Scope
-
-The system will allow:
-
-- User registration and secure authentication.
-
-- Role-based access control (Patient, Physician, Administrator).
-
-- Scheduling, cancellation, and rescheduling of medical appointments.
-
-- Viewing and management of appointment history.
-
-- Administration of users and medical specialties.
-
-- Appointment requests and notifications via WhatsApp integration.
-
-- Implementation using a 3-tier architecture (Frontend, Backend, Database).
-
-- Complete system documentation using UML diagrams and Entity-Relationship models.
+## 🎨 3. User Interface (UI/UX)
+📌 Visual design and user experience
+- 🖥️ [UI/UX](https://github.com/ADSO005/SIGCMI/wiki/3.-User-interface--design-(UI-%7C-UX)#-3-user-interface-design-uiux)
 
 ---
 
-## 💻 Technologies Used
-
-**Frontend:** 
-- Pug, Tailwind CSS
-
-**Backend:** 
-- Node.js, Express.js 
-
-**Database:** 
-- MySQL
-
-**Tools:** 
-- Git & GitHub 
-- Figma 
-- Scrum Methodology
+## 🏗️ 4. Technical Architecture
+📌 Technical structure of the system
+- ⚙️ [Technical Architecture](https://github.com/ADSO005/SIGCMI/wiki/4.-Technical-Architecture-and-Implementation#%EF%B8%8F-4-technical-architecture-and-implementation)
 
 ---
 
-## 🧠 Development Methodology
-
-The project is developed using the **Scrum** methodology, organizing the work into Sprints:
-
-- 🟢 Sprint 0 – Design and Modeling
+## 🚀 5. Deployment
+📌 System installation and execution 
+- 🔧 [Deployment](https://github.com/ADSO005/SIGCMI/wiki/5.-Deployment#-5-deployment)
 
 ---
 
-## 👥 Members and Roles
-
-|Name |Email |Roles |User|
-|---------------------|----------------------------|-----------|-----------|
-| Santiago Galindo | hernnadezsantiago.00@gmail.com | Full-stack | <a href="https://github.com/SANTIAGO-HERNANDEZ-1089" style="text-decoration: none;">@SANTIAGO-HERNANDEZ-1089</a> |
-| Joseph Gomez | gomezjoseph.ca@gmail.com | Back-end | <a href="" style="text-decoration: none;">@JosephGomez8</a> |
-| Cristians Marmolejo |CFMR25886781@soy.sena.edu.co | Full-stack | <a href="https://github.com/CristiansMarmolejo2412" style="text-decoration: none;">@CristiansMarmolejo2412</a> |
-| Karen Yulieth Herrera| herrerayulieth254@gmail.com | Analyst/Fronted | <a href="https://github.com/herrerayulieth254-star" style="text-decoration: none;">@herrerayulieth254-star</a> |
-
-
+## 📈 6. Project Management
+📌 Project management and methodology  
+- 👥 [Project Management](https://github.com/ADSO005/SIGCMI/wiki/6.-Project-Management#-6-project-management)
 
 ---
 
-## 🔗 Important Links
-
-- 📂 <a href="https://github.com/ADSO005/SIGCMI">Repository</a>
-
-- 🎨 [Figma Design](https://www.figma.com/design/qktdx9tseDBbUYzJdUoJVX/Untitled?node-id=0-1&p=f&t=YdFtI7v8Xel6MkcV-0)
-
-- 📊 <a href="https://github.com/orgs/ADSO005/projects/4">Project Board</a> 
+## 📦 7. Deliverables
+📌 Final project deliverables  
+- 📁 [Deliverables](https://github.com/ADSO005/SIGCMI/wiki/7.-Deliverables#-7-deliverables)
 
 ---
 
-## 📌 Project Status
+## 📚 8. User Stories
 
-In the design and modeling phase (Sprint 0).
+### ✨ Summary
+### 📌 [Short User Stories](https://github.com/ADSO005/SIGCMI/wiki/8.-Short-user-stories)
+- 🔵 [USER STORIES – PATIENT](https://github.com/ADSO005/SIGCMI/wiki/8.-Short-user-stories#-user-stories--patient)
+- 🔴 [USER STORIES – DOCTOR](https://github.com/ADSO005/SIGCMI/wiki/8.-Short-user-stories#-user-stories--doctor)
+- ⚫ [USER STORIES – ADMINISTRATOR](https://github.com/ADSO005/SIGCMI/wiki/8.-Short-user-stories#-user-stories--administrator)
+
+
