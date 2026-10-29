@@ -13,7 +13,7 @@ The system facilitates user registration, authentication, appointment scheduling
 
 ## 🎯 General Objective
 
-To develop a robust and scalable web-based system that allows for the efficient management of medical appointments, optimizing interaction between patients, physicians, and administrators through an organized architecture and best practices in software development.
+To create a web-based system that makes it easy to manage medical appointments, allowing patients, doctors, and administrators to organize and manage appointments efficiently through a well-organized and reliable system
 
 ---
 
@@ -25,7 +25,7 @@ The system will allow:
 
 - Role-based access control (Patient, Physician, Administrator).
 
-- Scheduling, cancellation, and rescheduling of medical appointments.
+- Programming, cancellation, and reprogramming of medical appointments.
 
 - Viewing and management of appointment history.
 
