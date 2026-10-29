@@ -24,7 +24,7 @@
 ### ✨ Summary
 ### 📌 [Short User Stories](https://github.com/ADSO005/SIGCMI-003/wiki/8.-Short-user-stories)
 - 🔵 [USER STORIES – PATIENT](https://github.com/ADSO005/SIGCMI-003/wiki/8.-Short-user-stories#-user-stories--patient)
-- 🔴 [USER STORIES – DOCTOR]()
+- 🔴 [USER STORIES – DOCTOR](https://github.com/ADSO005/SIGCMI-003/wiki/8.-Short-user-stories#-user-stories--doctor)
 - ⚫ [USER STORIES – ADMINISTRATOR]()
 
 
