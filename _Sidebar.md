@@ -19,37 +19,7 @@
 
 ---
 
-## 🎨 3. User Interface (UI/UX)
-📌 Visual design and user experience
-- 🖥️ [UI/UX](https://github.com/ADSO005/SIGCMI/wiki/3.-User-interface--design-(UI-%7C-UX)#-3-user-interface-design-uiux)
-
----
-
-## 🏗️ 4. Technical Architecture
-📌 Technical structure of the system
-- ⚙️ [Technical Architecture](https://github.com/ADSO005/SIGCMI/wiki/4.-Technical-Architecture-and-Implementation#%EF%B8%8F-4-technical-architecture-and-implementation)
-
----
-
-## 🚀 5. Deployment
-📌 System installation and execution 
-- 🔧 [Deployment](https://github.com/ADSO005/SIGCMI/wiki/5.-Deployment#-5-deployment)
-
----
-
-## 📈 6. Project Management
-📌 Project management and methodology  
-- 👥 [Project Management](https://github.com/ADSO005/SIGCMI/wiki/6.-Project-Management#-6-project-management)
-
----
-
-## 📦 7. Deliverables
-📌 Final project deliverables  
-- 📁 [Deliverables](https://github.com/ADSO005/SIGCMI/wiki/7.-Deliverables#-7-deliverables)
-
----
-
-## 📚 8. User Stories
+## 📚 3. User Stories
 
 ### ✨ Summary
 ### 📌 [Short User Stories](https://github.com/ADSO005/SIGCMI/wiki/8.-Short-user-stories)
