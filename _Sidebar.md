@@ -3,7 +3,7 @@
 ---
 
 ## 🧾 1. Roadmap
-📌 [Roadmap]()
+📌 [Roadmap](https://github.com/ADSO005/SIGCMI-003/wiki/Gantt-chart)
 
 ---
 
