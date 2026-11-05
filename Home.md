@@ -69,10 +69,10 @@ The project is developed using the **Scrum** methodology, organizing the work in
 
 |Name |Email |Roles |User|
 |---------------------|----------------------------|-----------|-----------|
-|Santiago Galindo |hernnadezsantiago.00@gmail.com | Back-end |<a href="https://github.com/SANTIAGO-HERNANDEZ-1089" style="text-decoration: none;">@SANTIAGO-HERNANDEZ-1089</a>|
+|Santiago Galindo |hernnadezsantiago.00@gmail.com | Full-stack |<a href="https://github.com/SANTIAGO-HERNANDEZ-1089" style="text-decoration: none;">@SANTIAGO-HERNANDEZ-1089</a>|
 |Cristians Marmolejo |CFMR25886781@soy.sena.edu.co | Full-stack |<a href="https://github.com/CristiansMarmolejo2412" style="text-decoration: none;">@CristiansMarmolejo2412</a>|
-|Joseph Gomez | gomezjoseph.ca@gmail.com | Back-end | <a href="" style="text-decoration: none;">@JosephGomez8</a> |
-|Karen Yulieth Herrera|herrerayulieth254@gmail.com | Analyst/Fronted |<a href="https://github.com/herrerayulieth254-star" style="text-decoration: none;">@herrerayulieth254-star</a>|
+|Joseph Gomez | gomezjoseph.ca@gmail.com | Full-stack | <a href="" style="text-decoration: none;">@JosephGomez8</a> |
+|Karen Yulieth Herrera|herrerayulieth254@gmail.com | Full-stack |<a href="https://github.com/herrerayulieth254-star" style="text-decoration: none;">@herrerayulieth254-star</a>|
 
 
 ---
